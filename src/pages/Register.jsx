@@ -6,6 +6,7 @@ import "./Auth.css";
 function Register() {
     const navigate = useNavigate();
     const [error, setError] = useState(null);
+    const [loading, setLoading] = useState(false);
     const [formData, setFormData] = useState({
         nombre: '',
         email: '',
